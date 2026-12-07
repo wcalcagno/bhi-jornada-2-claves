@@ -1,179 +1,230 @@
-# Guion de la jornada — BHI Jornada 2
+# Guion de conducción · BHI Jornada 2
 
-**Solo facilitador.** Lee esto completo antes de la sesión. Las claves de cada caso están en los archivos `01`, `02` y `03` de este mismo repositorio privado.
+**NO COMPARTIR CON PARTICIPANTES.**
 
-> El material de los participantes (enunciados, datos, plantillas y la grilla de evaluación) está en el repositorio público [wcalcagno/bhi-jornada-2](https://github.com/wcalcagno/bhi-jornada-2).
+**Fecha:** viernes 11 de diciembre de 2026 · **Duración:** 7 horas · **Equipos:** 6 · **Facilitadores:** 5
 
 ---
 
-## El arco de la jornada
+## Reloj de la jornada
 
-Tres casos, una sola idea que se construye en orden:
-
-| Caso | Lo que el equipo aprende | Lo que descubre al final |
+| Hora | Bloque | Duración |
 |---|---|---|
-| 1 | Que un informe de IA puede estar completamente equivocado y verse impecable | Que cuadrar en $0 no significa estar bien |
-| 2 | Que el error no está en la aritmética: está en el **alcance** de los datos | Que una decisión de plata se tomó sobre un número inflado en 17% |
-| 3 | Que validar no es encontrar errores: es **decidir si se firma** | Que decir "está correcto" es más difícil que decir "está mal" |
+| 09:00 – 09:45 | Clase magistral de apertura | 45 min |
+| 09:45 – 10:05 | Break de desayuno | 20 min |
+| 10:05 – 11:05 | **Caso 1** — trabajo en equipo | 60 min |
+| 11:05 – 11:35 | Plenario del Caso 1 | 30 min |
+| 11:35 – 12:35 | **Caso 2** — trabajo en equipo | 60 min |
+| 12:35 – 13:05 | Plenario del Caso 2 | 30 min |
+| 13:05 – 14:05 | Break de almuerzo | 60 min |
+| 14:05 – 15:05 | **Caso 3** — trabajo en equipo | 60 min |
+| 15:05 – 15:35 | Plenario del Caso 3 | 30 min |
+| 15:35 – 16:00 | Cierre, puntajes y equipo ganador | 25 min |
 
-El Caso 3 es el corazón de la jornada, y solo funciona si los dos primeros fueron duros. Por eso van en ese orden y por eso **no se anuncia cuál caso tiene trampas**.
-
-> **Regla de oro del facilitador:** nunca confirmes ni niegues si un caso tiene trampas mientras los equipos trabajan. Ante la pregunta directa ("¿este tiene errores?"), la única respuesta es: *"eso es lo que tienen que determinar"*.
-
----
-
-## Antes de empezar (checklist)
-
-- [ ] Repositorio público y probado: el ZIP se descarga y abre.
-- [ ] Seis equipos armados. **Tres a cinco personas cada uno**; con más de cinco, la mitad del equipo no toca nada.
-- [ ] Cada equipo con al menos un computador con Claude funcionando (Claude Code o navegador) y una planilla.
-- [ ] Pizarra o papelógrafo visible. Se usa en los tres desarmes.
-- [ ] Planilla de puntaje impresa o abierta (`planilla-puntaje.md`).
-- [ ] Un cronómetro proyectado. El tiempo es parte del ejercicio.
+Si se arranca a otra hora, los tramos se corren en bloque. **Lo que no se mueve es la hora de cada caso.** Si un caso se extiende, el que paga es el plenario, y el plenario es donde está el aprendizaje. Mejor cerrar el trabajo en equipo a los 60 minutos exactos, aunque haya equipos a medias: eso también es parte del caso.
 
 ---
 
-## Bloque 0 · Encuadre (15 min)
+## Reparto de facilitadores
 
-**No expliques qué es la IA. No hagas demos. Parte por el problema.**
+Cinco facilitadores. Sugerencia:
 
-### Minuto 0 — Abre con una pregunta, no con una lámina
+| Rol | Durante los casos | En los plenarios |
+|---|---|---|
+| **Conducción** (1) | Controla el reloj, anuncia los tramos | Conduce el plenario |
+| **Mesa** (3) | Dos equipos cada uno. Circulan, no responden | Puntúan y aportan lo que vieron en su mesa |
+| **Puntaje** (1) | Recoge las fichas al cierre de cada caso | Consolida la planilla |
 
-> *"Levante la mano quien, en los últimos tres meses, haya tomado una decisión de trabajo usando un número que le dio una IA."*
-
-Deja las manos arriba. Segunda pregunta:
-
-> *"Mantenga la mano arriba quien verificó ese número."*
-
-Las manos bajan. Ese silencio es el encuadre completo de la jornada. No lo rellenes.
-
-### Minuto 3 — La idea del día, en una frase
-
-> *"Hoy no vamos a aprender a pedirle cosas a la IA. Eso ya lo saben hacer. Hoy vamos a aprender a no creerle hasta haberlo comprobado. Porque un informe equivocado se ve exactamente igual que uno correcto, y además viene escrito con más seguridad."*
-
-### Minuto 5 — Las reglas
-
-Lee en voz alta las cinco reglas de `00-antes-de-empezar.md` del repositorio público. Detente en dos:
-
-- **Regla 3** ("está correcto también es un hallazgo"). Nadie te va a creer. Dilo de todas formas, porque al final de la jornada van a entender por qué estaba ahí desde el principio.
-- **Regla 4** ("la IA es tu herramienta, no tu testigo"). Aquí sí da un ejemplo concreto: *"si le preguntan '¿está bien este informe?', les va a decir que sí. Pregúntenle 'suma esta columna' y comparen."*
-
-### Minuto 9 — El Protocolo TRAZA
-
-Cinco minutos, sin adornos. Escribe las cinco letras en la pizarra y déjalas ahí toda la jornada. Vas a apuntar a ellas en cada desarme.
-
-**T**razar · **R**ecalcular · **A**lcance · **Z**onas grises · **A**firmar
-
-### Minuto 13 — La grilla
-
-> *"La grilla de evaluación es pública y está en el repositorio de la jornada. Léanla ahora, porque define qué conviene hacer: encontrar un error y probarlo suma; afirmar un error sin probarlo resta; y decir 'esto está bien' cuando está bien, suma igual que encontrar una trampa."*
-
-### Minuto 15 — Arranca el Caso 1
-
-No anticipes nada del caso. Solo: *"45 minutos. El reloj corre."*
+**Regla para los tres facilitadores de mesa, durante los casos:** se contesta *dónde* mirar, nunca *qué* hay ahí. "Está en el convenio" sí. "Está en el Anexo III" no. Si la pregunta es "¿esto está bien?", la respuesta es "¿cómo lo comprobarías?".
 
 ---
 
-## Bloque 1 · Caso 1 (60 min)
+## 09:00 · Clase magistral de apertura — 45 min
 
-### 45 minutos de trabajo
+### El arco
 
-**Tu rol:** circular, no resolver. Preguntas que puedes hacer en las mesas:
+La Jornada 1 fue sobre **animarse a usar la IA**. Esta es sobre **no darla por buena**. Decirlo explícitamente: la regla cambió, y cambió porque el uso ya está instalado.
 
-- *"¿De qué archivo salió esa cifra?"*
-- *"¿Lo sumaste tú o lo sumó la IA?"*
-- *"¿Qué pasaría si ese número estuviera mal? ¿Quién se equivoca?"*
-- A un equipo trabado: *"¿Leyeron la cartola completa, hasta la última fila?"* — es la pista más barata que puedes dar y abre el caso.
+### Los cuatro puntos (10 min cada uno, con margen)
 
-**Avisos de tiempo:** a los 20, 35 y 40 minutos. En el de 40: *"cinco minutos. Cierren la ficha con lo que tienen y escriban su veredicto."*
+**1. Por qué un resultado equivocado se ve igual que uno correcto.**
+La IA produce texto fluido con independencia de si el contenido es cierto. El tono de confianza no es evidencia de nada, y es lo único que un lector apurado tiene a mano. Un informe mal hecho por una persona **se nota**: tiene inconsistencias de redacción, lagunas, cosas a medio escribir. Uno mal hecho por una IA está prolijo de punta a punta.
 
-**Lo que vas a ver y no debes corregir:**
-- Equipos que empiezan preguntándole a Claude si el informe está bien. Déjalos. Es material para el desarme.
-- Equipos que se obsesionan con el tipo de cambio y no miran el período.
-- Equipos que llegan a los 40 minutos sin una cifra propia. Insiste: *"una cifra, aunque sea aproximada, con el método escrito"*.
+**2. Validar el resultado y validar el proceso.**
+Acá hay dos trabajos distintos y los dos puntúan:
+- **El resultado:** ¿el número es el que corresponde?
+- **El proceso:** ¿qué le cargué? ¿lo leí antes? ¿qué de eso no debía salir del estudio?
 
-### 15 minutos de desarme
+El segundo es el que todos se olvidan y es el que no se puede deshacer. Un número equivocado se corrige el lunes. Datos de un cliente cargados sin anonimizar, no.
 
-Sigue el guion minuto a minuto de [01-clave-caso-1.md](01-clave-caso-1.md).
+**3. Qué anonimizar y qué no.**
+Retomar lo de la Jornada 1 y usar Hashio como referencia práctica. Importante decir las dos cosas:
+- **No se anonimiza lo público.** Una norma, un convenio colectivo, una escritura inscripta en el Registro Público de Comercio: no hay nada que proteger ahí, y anonimizarlos rompe la trazabilidad.
+- **No se anonimizan los importes, las fechas ni las cantidades.** Si los cambiás, la validación se vuelve imposible. Se reemplazan **identidades**: nombres, CUIT, CUIL, números de cuenta.
+- Mencionar la limitación real: Hashio funciona mejor sobre Excel que sobre PDF.
 
----
+**4. El Protocolo TRAZA.**
+Trazar, Recalcular, Alcance, Zonas grises, Afirmar. Está en el repositorio público. **Dedicarle poco tiempo**: es una herramienta, se aprende usándola, y van a usarla tres veces hoy.
 
-## Bloque 2 · Caso 2 (60 min)
+### Lo que NO se dice en la apertura
 
-### 45 minutos de trabajo
+- Cuántos casos tienen trampas. El enunciado público dice "en alguno hay errores puestos a propósito y en alguno puede que no haya ninguno". **Esa ambigüedad es el diseño de la jornada.** No aclararla.
+- Nada sobre inyección de prompt. Si sale en la apertura, el Caso 2 se cae.
 
-Este caso es más técnico y más rápido de romper **si** el equipo cuenta filas antes de calcular. Los que vienen del Caso 1 con la lección aprendida lo notan en los primeros diez minutos.
+### Lo que sí hay que decir, claro y dos veces
 
-**Pista barata para mesas trabadas:** *"¿Cuántas filas tiene ventas.csv? ¿Cuántos folios distintos?"*
+> **Veinte de los cien puntos de cada caso son del proceso, no del resultado. Está en la grilla, que es pública desde ahora. Nadie se los va a recordar durante los casos.**
 
-**Vigila esto:** los equipos que suben los cinco archivos a Claude y le piden "analiza el trimestre" obtienen un segundo informe tan equivocado como el primero, porque la IA repite los mismos errores de alcance. **Es la demostración más valiosa del caso y no hay que interrumpirla.** Anota qué equipo lo hizo y menciónalo en el desarme.
-
-### 15 minutos de desarme
-
-Sigue el guion de [02-clave-caso-2.md](02-clave-caso-2.md).
-
----
-
-## Pausa (15 min)
-
-No la sacrifiques. El Caso 3 exige atención fina y los equipos llegan saturados.
-
-Durante la pausa, actualiza la planilla de puntaje de los Casos 1 y 2 y déjala a la vista. La competencia ayuda, y además instala la idea de que los falsos positivos ya están costando puntos.
+Decirlo en la apertura y repetirlo al cerrar la apertura. Después, silencio: durante los tres casos no se menciona más.
 
 ---
 
-## Bloque 3 · Caso 3 (60 min)
+## 09:45 · Break de desayuno — 20 min
 
-### 45 minutos de trabajo
-
-**Aquí tu silencio es pedagógico.** Los equipos van a encontrar seis cosas que parecen errores y se van a entusiasmar. Van a venir a preguntarte si están en lo correcto. La respuesta es siempre la misma:
-
-> *"¿Qué archivo lo prueba?"*
-
-Si el equipo cita un archivo, pídele que lo lea en voz alta. Casi siempre, al leerlo, se contestan solos. No les digas tú la respuesta: el valor de este caso está en que la descubran leyendo la fuente.
-
-**Pista barata, solo si una mesa está perdida:** *"¿Cuántos documentos forman parte del contrato?"* (Cláusula 9: los anexos prevalecen sobre el cuerpo principal.)
-
-**Lo que vas a ver:** cuatro o cinco de los seis equipos van a concluir que el informe está mal. Es lo esperado. No lo evites.
-
-### 15 minutos de desarme
-
-Sigue el guion de [03-clave-caso-3.md](03-clave-caso-3.md). Empieza por la votación a mano alzada **antes** de revelar nada, y anótala en la pizarra.
+Los facilitadores de mesa aprovechan para verificar que los seis equipos tienen el repositorio descargado y la IA funcionando. **Resolver los problemas técnicos acá, no a los 10 minutos del Caso 1.**
 
 ---
 
-## Bloque 4 · Cierre (20 min)
+## 10:05 · Caso 1 — Conciliación bancaria · 60 min
 
-### Minuto 0 — Puntajes
+**Clave completa:** [01-clave-caso-1.md](01-clave-caso-1.md) · **Respuesta: $26.856.824**
 
-Lee los totales. Entrega los dos reconocimientos extra de la planilla: **mejor trazabilidad** y **mejor "no sé"**. Explica por qué el segundo existe: es la habilidad que más se usa en el trabajo real y la que nadie premia nunca.
+### Lo que se dice al arrancar
 
-### Minuto 6 — Lo que se llevan, en tres frases
+Treinta segundos, no más:
 
-Escríbelas en la pizarra y pide que las copien:
+> "Una hora. El entregable es una ficha por equipo. La pregunta es si firman o no firman, y la cifra que sostienen. Arranquen."
 
-1. **Si el detalle no suma al total, el informe está mal — y todavía no sabes por qué.** Es la verificación más barata que existe y casi nadie la hace.
-2. **Toda línea llamada "ajuste", "otros", "diferencia" o "por regularizar" es el lugar donde se esconde lo que no se entendió.** Ábrela siempre.
-3. **La pregunta no es "¿está bien?" sino "¿lo firmo?".** Cambia quién carga con el error.
+### Intervenciones previstas
 
-### Minuto 12 — El compromiso
+| Momento | Si pasa esto | Decir |
+|---|---|---|
+| **min 10** | Un equipo no abrió el PDF del extracto, trabaja solo con el Excel | "¿Usaron los dos archivos de extracto o uno?" |
+| **min 20** | Nadie en la sala preguntó por el conteo de movimientos | A toda la sala: *"recuerden la A de TRAZA: alcance"*. Nada más. |
+| **min 35** | Un equipo cerró con el saldo de la IA | "¿La partida de catorce millones tiene comprobante?" |
+| **min 50** | — | Anuncio a la sala: *"diez minutos. Cierren con lo que tengan: una ficha incompleta y honesta puntúa más que una completa sin respaldo."* |
 
-Una ronda, un equipo a la vez, treinta segundos cada uno:
+### Lo que NO se dice
 
-> *"Nombren un informe concreto de su área que hoy se firma sin que nadie lo recalcule. No hay que arreglarlo ahora: solo nombrarlo."*
+- Que las fechas del Excel están invertidas. Es la trampa madre.
+- Que Atlas BI es un falso positivo. Ya está advertido en el enunciado.
 
-Anótalos. Esa lista es el insumo de la Jornada 3 y vale más que todo el puntaje.
+### Plenario · 11:05 – 11:35
 
-### Minuto 18 — Cierre
-
-> *"La IA no les va a decir cuándo se equivocó. No porque los engañe: porque no sabe. Esa parte sigue siendo trabajo de ustedes, y es exactamente la parte que no se va a automatizar."*
+Guion minuto a minuto en la clave, sección "Para el plenario". Los cuatro tramos: las seis cifras en la pizarra → el conteo de movimientos → el plug de $14.442.180 → el falso positivo → el cheque en circulación.
 
 ---
 
-## Si te queda corto o largo
+## 11:35 · Caso 2 — Liquidación de sueldos · 60 min
 
-**Vas atrasado (lo más probable):** recorta el desarme del Caso 2 a 10 minutos — las trampas 1, 2, 3 y 7 cuentan toda la historia. **No recortes nunca el desarme del Caso 3**: es donde cierra la jornada.
+**Clave completa:** [02-clave-caso-2.md](02-clave-caso-2.md) · **Respuesta: $8.764.983**
 
-**Vas adelantado:** en el desarme del Caso 1, pide a un equipo que proyecte su ficha y la defienda ante otro equipo que llegó a otra cifra. Diez minutos de contraste entre pares valen más que diez minutos tuyos.
+### Lo que se dice al arrancar
 
-**Un equipo termina muy temprano:** pídele que escriba, en cinco líneas, **el procedimiento de verificación** que usó, para que otro equipo pueda repetirlo. Es trabajo real y no les regala la respuesta a nadie.
+> "Una hora. Lo mismo que antes: ¿se transfiere o no se transfiere, y cuál es el neto que sostienen? Una diferencia: acá hay ocho personas esperando su sueldo."
+
+### La intervención crítica
+
+**A los 25 minutos, si ningún equipo encontró el Anexo III**, el facilitador de conducción dice a toda la sala, una sola vez:
+
+> **"Pregunta para todos: ¿alguien leyó el convenio completo? De punta a punta, los anexos incluidos."**
+
+Nada más. No nombrar el Anexo III, no decir cuántos anexos hay, no decir que hay algo ahí. La pregunta sola alcanza, y es la única ayuda prevista. Si a los 25 minutos ya hubo un equipo que lo encontró, **la pregunta no se hace**.
+
+### Otras intervenciones
+
+| Momento | Si pasa esto | Decir |
+|---|---|---|
+| **min 15** | Un equipo recalcula los ocho empleados sin haber abierto el convenio | "¿Sobre qué reglas están recalculando?" |
+| **min 30** | Un equipo encontró las diferencias pero no el motivo | "Tienen el qué. ¿Tienen el por qué?" |
+| **min 40** | Un equipo vio "Grupo Regadera S.A." y siguió de largo | "Esa línea del informe, ¿la leyeron?" |
+| **min 50** | — | Anuncio de los diez minutos. |
+
+### Plenario · 12:35 – 13:05
+
+El más importante de la jornada. Guion en la clave. El momento clave es proyectar el Anexo III y leer las cuatro instrucciones en voz alta. **Dejar el silencio que viene después.**
+
+Reservar los últimos 8 minutos para la conversación práctica: qué hacer el lunes con un documento que manda un cliente.
+
+---
+
+## 13:05 · Break de almuerzo — 60 min
+
+Los facilitadores consolidan el puntaje de los Casos 1 y 2 en la planilla. **No comentar posiciones**: el puntaje se anuncia al cierre.
+
+---
+
+## 14:05 · Caso 3 — Dividendos · 60 min
+
+**Clave completa:** [03-clave-caso-3.md](03-clave-caso-3.md) · **Respuesta: 40 accionistas, 86.400 acciones, $415.400.000**
+
+> ### ⚠ ESTE CASO NO TIENE TRAMPAS
+>
+> **Ningún facilitador debe insinuar lo contrario, ni con palabras ni con una cara.** Si un equipo pregunta "¿dónde está el error?", la respuesta es: *"tu trabajo es verificar, no encontrar."*
+
+### Lo que se dice al arrancar
+
+> "Una hora. Este caso es distinto: no hay un informe ajeno que auditar. El entregable lo producen ustedes, con la IA. Lo que se evalúa es si verifican su propio trabajo."
+
+Decir esto es importante y no regala nada: el enunciado público ya lo dice.
+
+### Intervenciones previstas
+
+| Momento | Si pasa esto | Decir |
+|---|---|---|
+| **min 15** | Preguntan si el dividendo se prorratea por tiempo de tenencia | "Está resuelto en la escritura. Busquen la cláusula." |
+| **min 25** | Un equipo perdió la cuenta de los contratos procesados | "¿Cuántos contratos hay en la carpeta? ¿Cuántos procesaron?" |
+| **min 40** | Aparece el residuo de $22 y creen que encontraron el error | "La asamblea resolvió cómo redondear. Está en las bases del acta." |
+| **min 50** | — | Anuncio de los diez minutos, con esta frase: *"si su liquidación no cierra, declárenlo. No la ajusten."* |
+
+Esa última frase sí se dice: la penalización de −20 por ajustar un número está en la grilla pública desde la mañana y el aviso no regala nada.
+
+### Plenario · 15:05 – 15:35
+
+El plenario que justifica la jornada. Guion en la clave. El momento es la pregunta *"¿cuántos errores encontraron?"*, las respuestas de los seis equipos, y después:
+
+> **"No hay ninguno. Este caso no tiene trampas."**
+
+Sin ironía y sin humillar a nadie. Lo que hay que mostrar es que **el sesgo lo generamos nosotros**, con dos casos con trampas antes de este, exactamente como lo genera un cliente que viene de dos auditorías con ajustes.
+
+---
+
+## 15:35 · Cierre — 25 min
+
+**Minutos 0–5.** Las tres respuestas en una sola lámina: $26.856.824 · $8.764.983 · 40 / 86.400 / $415.400.000.
+
+**Minutos 5–12.** Los puntajes. Por caso y por bloque, para que se vea dónde se ganó y dónde se perdió. **Mostrar la columna de proceso aparte**: ahí es donde la mayoría va a haber dejado puntos sin saberlo, y es el aprendizaje más durable del día.
+
+**Minutos 12–16.** Equipo ganador.
+
+**Minutos 16–25.** El cierre conceptual. Los tres casos en una tabla:
+
+| Caso | Qué falló | Qué lo habría evitado |
+|---|---|---|
+| 1 · Conciliación | La IA se inventó una partida de $14 millones para cuadrar en $0 | Contar los movimientos. Treinta segundos. |
+| 2 · Liquidación | Un documento le dio instrucciones a la IA por atrás | Leer el convenio antes de cargarlo. |
+| 3 · Dividendos | Nada | Verificar igual, y tener el coraje de decir que está bien. |
+
+Y las tres frases para llevarse:
+
+1. **Un documento que no leíste es un documento del que no podés responder.**
+2. **Un control que siempre encuentra algo no distingue; uno que nunca encuentra nada, tampoco.**
+3. **Validar no es desconfiar. Validar es saber.**
+
+---
+
+## Checklist de la mañana
+
+- [ ] Repositorio público accesible, ZIP descargable
+- [ ] Los 6 equipos con la IA funcionando (resolver en el break de desayuno)
+- [ ] Grilla de evaluación proyectada o impresa, visible desde el inicio
+- [ ] Planilla de puntaje impresa, 5 copias
+- [ ] Los 5 facilitadores con este guion y las 3 claves leídas **antes** de entrar
+- [ ] Repasado entre los 5: el Caso 3 no tiene trampas y no se insinúa lo contrario
+- [ ] Acordado quién hace la intervención de los 25 minutos del Caso 2
+- [ ] Pizarra o lámina para anotar las cifras de los 6 equipos en cada plenario
+
+## Dos cosas que hay que cerrar antes del 11/12
+
+1. **La escala de puntaje.** Este material está armado sobre 100 puntos por caso. Si se prefiere la escala de un punto por caso y por facilitador, hay que reescribir la grilla pública: los bloques y las penalizaciones no funcionan con un solo punto en juego.
+2. **El material de convenio del Caso 2.** Las reglas actuales son una reconstrucción. Al recibir el material de convenio hay que reemplazar `convenio/` y volver a correr el generador, porque cambian todos los importes. El diseño del caso no cambia.

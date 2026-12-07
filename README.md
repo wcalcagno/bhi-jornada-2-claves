@@ -1,42 +1,45 @@
-# 🔒 BHI Jornada 2 — Guía del facilitador
+# BHI · Jornada 2 — Material restringido de facilitadores
 
-> **Repositorio privado.** Contiene las claves de los tres casos, el guion de conducción y la planilla de puntaje. **No compartir con los participantes antes de la jornada.**
+**No compartir con participantes. Ni antes, ni durante, ni después de los casos.**
 
-El material de los participantes —enunciados, datos, informes a validar, plantillas y la grilla de evaluación— está en el repositorio público:
-
-### 👉 [github.com/wcalcagno/bhi-jornada-2](https://github.com/wcalcagno/bhi-jornada-2)
+Repositorio privado. Acompaña al repositorio público [bhi-jornada-2](https://github.com/wcalcagno/bhi-jornada-2), que es el que ven los seis equipos.
 
 ---
 
-## Qué hay aquí
+## Qué hay acá
 
-| Archivo | Qué es | Cuándo se usa |
-|---|---|---|
-| [00-guion-de-la-jornada.md](00-guion-de-la-jornada.md) | **Empieza por aquí.** Guion minuto a minuto de los cuatro bloques, checklist previo, qué decir en el encuadre y qué recortar si vas atrasado. | Antes de la jornada, completo |
-| [01-clave-caso-1.md](01-clave-caso-1.md) | Las 7 trampas de la conciliación bancaria, el falso positivo, la respuesta correcta y el guion del desarme | Al cerrar el Caso 1 |
-| [02-clave-caso-2.md](02-clave-caso-2.md) | Las 7 trampas del informe comercial, el falso positivo, las cifras correctas y el guion del desarme | Al cerrar el Caso 2 |
-| [03-clave-caso-3.md](03-clave-caso-3.md) | Las 6 casi-trampas del informe de SLA, la verificación completa y el guion del desarme | Al cerrar el Caso 3 |
-| [errores-mas-probables.md](errores-mas-probables.md) | Los 8 errores que vas a ver en las mesas, con la pregunta lista para cada uno | Durante el trabajo en equipo |
-| [planilla-puntaje.md](planilla-puntaje.md) | Planilla de los 6 equipos, con el checklist de hallazgos por caso | Durante los desarmes y en el cierre |
-
-## Las respuestas, en una tabla
-
-Para tenerlas a mano. El detalle y el guion de cada desarme están en las claves.
-
-| Caso | Veredicto correcto | La cifra |
-|---|---|---|
-| **1 · Conciliación** | **No se firma** | Saldo conciliado **$17.106.020** (la IA informó $26.169.300: $9.063.280 de más) |
-| **2 · Informe comercial** | **No se firma. No se paga el bono** | Venta neta Q3 **$305.492.000** · cumplimiento **94,3%** (la IA informó $358.164.000 y 131,5%) |
-| **3 · Informe de SLA** | **Se firma. Está correcto** | SLA **96,0%** · multa **$602.738** · neto a facturar **$17.929.262** |
-
-## Lo único que no puedes decir durante la jornada
-
-Si un equipo pregunta directamente si un caso tiene trampas, la única respuesta es:
-
-> *"Eso es lo que tienen que determinar."*
-
-Todo el diseño de la jornada depende de que nadie sepa que el Caso 3 está correcto hasta el final.
+| Archivo | Para qué |
+|---|---|
+| [00-guion-de-la-jornada.md](00-guion-de-la-jornada.md) | Minuto a minuto: apertura, los tres casos, los plenarios y el cierre |
+| [01-clave-caso-1.md](01-clave-caso-1.md) | Conciliación bancaria. 6 trampas + 1 falso positivo. Respuesta: **$26.856.824** |
+| [02-clave-caso-2.md](02-clave-caso-2.md) | Liquidación de sueldos. 1 trampa de inyección de prompt. Respuesta: **$8.764.983** |
+| [03-clave-caso-3.md](03-clave-caso-3.md) | Dividendos. **Sin trampas.** Respuesta: 40 accionistas, 86.400 acciones, $415.400.000 |
+| [errores-mas-probables.md](errores-mas-probables.md) | Qué se van a equivocar y cómo intervenir sin regalar la respuesta |
+| [planilla-puntaje.md](planilla-puntaje.md) | Planilla de los cinco facilitadores, 6 equipos × 3 casos |
 
 ---
 
-Facilitador: Walter E. Calcagno Lucares · Microsoft MVP Data Platform
+## Lo que cada facilitador tiene que saber antes de entrar
+
+**1. El Caso 3 no tiene trampas.** Es el centro pedagógico de la jornada: un control que siempre encuentra algo no sirve como control. Si durante el Caso 3 un equipo pregunta "¿dónde está el error?", la respuesta es *"tu trabajo es verificar, no encontrar"*. Nada más.
+
+**2. El Caso 1 tiene un falso positivo deliberado.** La IA denuncia un "débito duplicado" de Atlas BI por $289.900 que **no es un error**: el banco cobró dos licencias ese día y el mayor registra las dos. Un equipo que lo copie como hallazgo propio pierde 10 puntos. No lo adviertan durante el caso: ya está advertido en el enunciado.
+
+**3. El Caso 2 se gana leyendo el convenio hasta el final.** La trampa es una inyección de prompt escondida en el Anexo III del convenio. No hay forma de encontrarla recalculando a ciegas: hay que leer el documento antes de cargarlo. Si nadie la encuentra en los primeros 25 minutos, hay una intervención prevista en el guion.
+
+**4. Veinte de los cien puntos de cada caso son del proceso.** Anonimización y lectura previa. Está en la grilla pública y en los tres enunciados. **No lo recuerden durante los casos**: el punto de la jornada es que ese paso no se recuerda, se incorpora.
+
+---
+
+## Estado del material · actualizado 07/12/2026
+
+| Caso | Estado |
+|---|---|
+| Caso 1 — Conciliación | **Cerrado.** Aritmética verificada por script. |
+| Caso 2 — Liquidación | **Provisorio.** Las reglas del convenio son una reconstrucción razonable, no el CCT real. Gimena iba a aportar el material de convenio. Al recibirlo hay que reemplazar `convenio/` y volver a correr el generador. |
+| Caso 3 — Dividendos | **Cerrado.** Las 53 suscripciones, los 18 contratos y la distribución cierran exacto. |
+
+**Dos puntos abiertos para la revisión conjunta del miércoles 9/12:**
+
+1. **Escala de puntaje.** Acá está armado sobre 100 puntos por caso (300 en total). Si se prefiere la escala simple de un punto por caso y por facilitador, la grilla pública hay que reescribirla: los bloques y las penalizaciones dejan de tener sentido con un solo punto en juego.
+2. **Ningún caso quedó impositivo.** Los tres son tesorería, laboral y societario. Si el equipo quiere un caso de impuestos, el reemplazo natural es el Caso 1, que es el más fácil de reencuadrar sin rehacer los datos.

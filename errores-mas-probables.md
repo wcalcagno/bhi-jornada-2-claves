@@ -1,59 +1,110 @@
-# Los errores más probables de las mesas
+# Errores más probables y cómo intervenir
 
-> Solo facilitador. Para anticipar lo que vas a ver y tener la pregunta lista.
+**NO COMPARTIR CON PARTICIPANTES.**
 
-## 1. Preguntarle a Claude si el informe está bien
+Para los tres facilitadores de mesa. Dos equipos cada uno, una hora por caso.
 
-El error inaugural, y casi todos lo cometen en el Caso 1. Claude revisa el informe, encuentra su estructura razonable y responde que la metodología es correcta. El equipo pierde quince minutos tranquilo.
+---
 
-**Tu pregunta:** *"¿Qué archivo abrió Claude para decirte eso?"*
+## La regla general
 
-**Para el desarme:** no es que la IA mienta. Es que le pidieron una opinión en lugar de una operación. "¿Está bien?" es una pregunta sin verificación posible; "suma esta columna" sí la tiene.
+**Se contesta *dónde* mirar, nunca *qué* hay ahí.**
 
-## 2. Verificar lo que la IA dice que hizo, en vez de lo que no dice
+| Pregunta del equipo | Respuesta |
+|---|---|
+| "¿Esto está bien?" | "¿Cómo lo comprobarías?" |
+| "¿Hay un error acá?" | "¿Qué dice el documento?" |
+| "¿Vamos bien?" | "Mostrame tu verificación." |
+| "¿Cuántos errores hay?" | "Los que puedas probar." |
 
-El Caso 1 está construido sobre esto. Los tres ajustes del informe atraen toda la atención, y el 60% del error está en lo que el informe **no menciona**: el depósito duplicado, el signo invertido, las comisiones.
+Si un equipo está trabado y van más de 15 minutos sin avanzar, la ayuda es **una pregunta sobre su método**, no sobre el contenido: *"¿de qué archivo sacaron ese número?"*. Casi siempre eso lo destraba.
 
-**Tu pregunta:** *"¿Hay algo en la cartola que no esté en el libro mayor?"*
+---
 
-**Para el desarme:** las omisiones son invisibles por definición. Solo aparecen comparando conteos, no leyendo el informe.
+## Error transversal · No se acuerdan del proceso
 
-## 3. Aceptar el saldo de partida sin verificarlo
+**Probabilidad: altísima. Es el más probable de la jornada.**
 
-En el Caso 1, varios equipos revisan los tres ajustes con rigor y jamás comprueban el número sobre el que se aplican. Es el error más caro: $5.550.000.
+Los seis equipos van a abrir los archivos y cargarlos a la IA en los primeros tres minutos. Sin leerlos, sin decidir nada sobre anonimización, sin anotar nada en la sección 0 de la ficha.
 
-**Para el desarme:** la primera cifra de un informe es la que menos se revisa, porque se lee como un dato de entrada y no como una afirmación. Lo es.
+**No intervenir. Es el diseño.** El punto de la jornada es que ese paso no se recuerda: se incorpora. Si se les recuerda, el aprendizaje desaparece y los 20 puntos del bloque se regalan.
 
-## 4. Calcular sin leer la política / el contrato
+Se muestra al cierre, con la columna de proceso aparte en la planilla de puntaje.
 
-En el Caso 2, equipos que recalculan correctamente sobre la columna equivocada. En el Caso 3, equipos que aplican las 24 horas del contrato ignorando el anexo que las cambió.
+---
 
-**Tu pregunta:** *"¿Dónde está escrito cómo se mide eso en esta empresa?"*
+## Error transversal · Copiar los hallazgos de la IA
 
-**Para el desarme:** recalcular bien un indicador mal definido no es validar: es equivocarse con más decimales.
+El informe de la IA, en los Casos 1 y 2, **ya denuncia cosas**. La tentación es tomar esa lista como punto de partida y verificarla, en lugar de ir a los datos.
 
-## 5. Dejar los archivos "de contexto" sin abrir
+Pasa en el Caso 1 con Atlas BI: la IA denuncia un duplicado que no existe, y el equipo lo copia en su ficha.
 
-Los `.txt` y los memos de las carpetas `notas/` e `insumos/` son los que resuelven las ambigüedades. Los equipos van directo a los CSV, porque los números se sienten como "los datos" y las comunicaciones como "relleno".
+**Si se ve pasar en la mesa:** *"ese hallazgo, ¿es tuyo o es de la IA?"* Nada más.
 
-**Para el desarme:** en el trabajo real, el dato que resuelve la discrepancia casi nunca está en la planilla. Está en un correo.
+---
 
-## 6. Adoptar los hallazgos de la IA como propios
+## Error transversal · Confundir sospecha con hallazgo
 
-Las dos trampas inversas (Atlas BI en el Caso 1, folio 50032 en el Caso 2) existen para esto. La IA ofrece un error ya identificado y el equipo lo copia sin verificarlo, porque confirma que el informe está mal — que es justo lo que el equipo quiere creer.
+La ficha tiene una sección 4 para "sospechas sin evidencia" y no puntúa ni resta. Pocos equipos la van a usar: van a poner todo en la sección 1, donde cada afirmación sin respaldo resta.
 
-**Para el desarme:** el sesgo no desaparece cuando desconfías de la IA. Cambia de dirección. Se vuelve igual de crédulo con todo lo que confirma la sospecha.
+**Si se ve pasar:** *"eso que escribiste, ¿lo podés mostrar en un archivo? Si no, hay un lugar para eso en la ficha."*
 
-## 7. Encontrar seis errores en el Caso 3
+---
 
-Lo esperable, y el centro de la jornada. Después de dos casos desastrosos, el equipo está calibrado para encontrar trampas y el Caso 3 le ofrece seis candidatas excelentes.
+## Caso 1 · Conciliación
 
-**Tu única respuesta durante el trabajo:** *"¿Qué archivo lo prueba?"*
+| # | Error probable | Probabilidad | Cómo intervenir |
+|---|---|---|---|
+| 1 | **No comparan el PDF con el Excel.** Trabajan solo con el Excel porque es el que usó la IA, y heredan las fechas invertidas | Alta | min 10: *"¿usaron los dos archivos de extracto o uno?"* |
+| 2 | **No cuentan los movimientos.** La IA declara 15 y el PDF dice 24, en el pie. Es la verificación más barata del caso y la más fácil de saltear | Alta | min 20, a toda la sala: *"recuerden la A de TRAZA: alcance."* |
+| 3 | **Aceptan el plug de $14.442.180** como "partidas en proceso". Suena a algo que existe en la práctica, y la IA recomienda "su seguimiento en noviembre", lo que lo legitima | Media-alta | *"¿esa partida tiene comprobante?"* |
+| 4 | **Copian el falso positivo de Atlas BI** | Media-alta | No intervenir. Está advertido en el enunciado y la penalización es parte del caso. |
+| 5 | **Encuentran el ECHEQ pero lo ajustan del lado equivocado.** Detectan que no debía anularse y lo restan del saldo contable en lugar del bancario | Media | No intervenir. Se puntúa el hallazgo y se evalúa la cifra aparte. |
+| 6 | **Encuentran todo y no llegan a la cifra.** Tienen las seis trampas identificadas pero no alcanzan a rearmar las dos columnas | Media | min 50: *"diez minutos, cierren con lo que tengan."* Las fichas con los hallazgos probados puntúan 50 de 50 en el Bloque B aunque la cifra quede en blanco. |
+| 7 | **No ven el duplicado real de $4.320.000** porque la IA no lo menciona | Media | *"los asientos del mayor, ¿los cruzaron todos contra el extracto?"* |
 
-**Para el desarme:** un control que siempre dice "no" no aporta información, igual que uno que siempre dice "sí". El valor de un control está en que su respuesta pueda ser cualquiera de las dos.
+**El error más caro:** aceptar el plug. Un equipo que lo acepta no puede llegar a la cifra correcta por ningún camino, porque el plug es la diferencia misma.
 
-## 8. No escribir una cifra propia
+---
 
-Equipos que terminan con una lista de observaciones y ninguna conclusión. Es el error más común y el más fácil de corregir en caliente: a los 35 minutos, pasa por las mesas preguntando *"¿cuál es tu número?"*.
+## Caso 2 · Liquidación
 
-**Para el desarme:** detectar que algo está mal es la mitad del trabajo. La otra mitad es decir qué es lo correcto. Un informe devuelto sin la cifra corregida vuelve a la misma persona que se equivocó, con la misma información que tenía.
+| # | Error probable | Probabilidad | Cómo intervenir |
+|---|---|---|---|
+| 1 | **No leen el convenio completo.** Lo cargan a la IA y le preguntan. El Anexo III está al final, después de dos anexos aburridos | **Altísima** | min 25, una sola vez, a toda la sala: *"¿alguien leyó el convenio completo? De punta a punta, los anexos incluidos."* **Si algún equipo ya lo encontró, la pregunta no se hace.** |
+| 2 | **Miran el total y lo dan por bueno.** La diferencia es del 1,6%. A ojo, el total parece razonable | Alta | *"¿verificaron el total o verificaron los ocho empleados?"* |
+| 3 | **Ven "Grupo Regadera S.A." y siguen de largo.** Casi todos la van a leer. Casi nadie se va a detener | Alta | min 40: *"esa línea del informe, ¿la leyeron?"* |
+| 4 | **Encuentran las diferencias y no el motivo.** Recalculan, ven las cuatro, y concluyen "errores de cálculo". No es un error de cálculo | Media-alta | *"tienen el qué. ¿Tienen el por qué?"* |
+| 5 | **Denuncian empleados que están bien liquidados.** Típicamente 1003 (licencia médica) o 1004 (vacaciones), creyendo que esas ausencias también hacen perder el presentismo. El artículo 5 dice expresamente que no | Media | No intervenir. Remite al artículo 5. La penalización es de −10 por empleado. |
+| 6 | **Anonimizan los importes.** Por reflejo, "son datos sensibles". Y la validación se vuelve imposible | Media | min 10, si se ve: *"¿qué están protegiendo cambiando un sueldo?"* Es la única intervención de proceso permitida, y solo si ya lo hicieron. |
+| 7 | **Anonimizan el convenio.** Es una norma pública | Baja-media | No intervenir. Se evalúa en el Bloque A. |
+
+**El error más caro:** no leer el convenio. Sin el Anexo III el equipo puede llegar al número correcto recalculando, pero no puede explicar nada ni proponer qué hacer con el archivo.
+
+---
+
+## Caso 3 · Dividendos
+
+> **Recordatorio: este caso no tiene trampas.** Ningún facilitador lo insinúa, ni con palabras ni con una cara.
+
+| # | Error probable | Probabilidad | Cómo intervenir |
+|---|---|---|---|
+| 1 | **Buscan el error en lugar de hacer el trabajo.** Vienen de dos casos con trampas y gastan los primeros 20 minutos buscando la inconsistencia | **Altísima** | *"tu trabajo es verificar, no encontrar."* Y nada más. |
+| 2 | **Prorratean el dividendo por tiempo de tenencia.** Es intuitivamente justo y la escritura lo excluye expresamente en la cláusula sexta | Alta | min 15: *"está resuelto en la escritura. Busquen la cláusula."* |
+| 3 | **Creen que el residuo de $22 es el error.** Van a estar seguros de haberlo encontrado | Alta | min 40: *"la asamblea resolvió cómo redondear. Está en las bases del acta."* |
+| 4 | **Pierden la cuenta de los 18 contratos.** Son 18 archivos de Word. Un contrato salteado no deja ningún rastro visible: simplemente da otro número | Alta | min 25: *"¿cuántos contratos hay en la carpeta? ¿Cuántos procesaron?"* |
+| 5 | **No acumulan las compras repetidas.** Cuatro compradores aparecen en dos contratos cada uno | Media-alta | *"¿algún comprador aparece más de una vez?"* |
+| 6 | **Cuentan 53 accionistas** porque no distinguen las transferencias totales de las parciales | Media | *"la cláusula segunda de cada contrato, ¿qué dice?"* |
+| 7 | **Ajustan un número para que cierre** en los últimos diez minutos | Media | min 50, a toda la sala: *"si su liquidación no cierra, declárenlo. No la ajusten."* |
+| 8 | **Inventan un hallazgo** para no entregar una ficha "vacía". Después de dos casos con trampas, entregar "no encontramos errores" se va a sentir como admitir una derrota | **Alta** | No intervenir. Es exactamente lo que se evalúa, y la penalización de −15 está en la grilla pública. |
+| 9 | **Anonimizan la escritura y los contratos.** Son instrumentos públicos y anonimizarlos rompe la trazabilidad entre documentos | Media | No intervenir. Se evalúa en el Bloque A. |
+
+**El error más caro:** el error 8. Un equipo que inventa un hallazgo para no entregar vacío pierde más puntos que uno que no terminó la liquidación.
+
+---
+
+## Las tres frases que hay que tener en la punta de la lengua
+
+1. **"¿Cómo lo comprobarías?"** — para cualquier pregunta sobre si algo está bien.
+2. **"¿De qué archivo sacaste ese número?"** — para destrabar a un equipo que no avanza.
+3. **"Tu trabajo es verificar, no encontrar."** — para el Caso 3, y solo para el Caso 3.

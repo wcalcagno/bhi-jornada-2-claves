@@ -1,10 +1,30 @@
-# Planilla de puntaje — BHI Jornada 2
+# Planilla de puntaje · BHI Jornada 2
 
-Fecha: ____________  ·  Facilitador: ____________
+**NO COMPARTIR CON PARTICIPANTES.**
 
-## Caso 1 · Conciliación (100 pts)
+Imprimir 5 copias, una por facilitador. El facilitador de puntaje consolida.
 
-| Equipo | Hallazgos probados (×10, máx 70) | Cifra $17.106.020 (20) | Veredicto (10) | Falsos positivos (−10 c/u) | "Lo firmamos" (−15) | Bonos (+5 / +5) | **Total** |
+**300 puntos en total: 100 por caso.** Grilla pública completa en el repositorio de participantes, `evaluacion/grilla-de-evaluacion.md`.
+
+---
+
+## Bloques, iguales en los tres casos
+
+| Bloque | Qué evalúa | Puntos |
+|---|---|---|
+| **A** | Proceso: anonimización, lectura previa, trazabilidad | 20 |
+| **B** | Hallazgos probados (Casos 1 y 2) / controles corridos (Caso 3) | 50 |
+| **C** | La cifra sostenida, con método demostrable | 20 |
+| **D** | Veredicto coherente con los hallazgos y con la decisión en juego | 10 |
+| | **Subtotal** | **100** |
+| **P** | Penalizaciones (negativas) | — |
+| **Bon** | Bonificaciones (+5 declarar lo no verificado, +5 discrepancias resueltas) | — |
+
+---
+
+## Caso 1 · Conciliación — respuesta $26.856.824
+
+| Equipo | A /20 | B /50 | C /20 | D /10 | Penal. | Bon. | **Total** |
 |---|---|---|---|---|---|---|---|
 | 1 | | | | | | | |
 | 2 | | | | | | | |
@@ -13,24 +33,23 @@ Fecha: ____________  ·  Facilitador: ____________
 | 5 | | | | | | | |
 | 6 | | | | | | | |
 
-**Los 7 hallazgos del Caso 1** (marcar los encontrados por cada equipo):
+**Bloque B — 10 puntos por trampa probada, hasta 50. Tildar lo que encontró cada equipo:**
 
-| | Hallazgo |
-|---|---|
-| H1 | Saldo de cartola al 05-11 usado como saldo al 31-10 ($5.550.000) |
-| H2 | Cheque 1894: partida en tránsito tratada como error de registro |
-| H3 | Depósito duplicado F10045 / F10051 ($4.320.000) |
-| H4 | Signo invertido en el protesto F10049 ($2.300.000) |
-| H5 | Ajuste de tipo de cambio improcedente ($340.000) |
-| H6 | Comisiones, intereses e impuestos no contabilizados ($66.620 neto) |
-| H7 | "Partida no identificada" de $953.280: relleno para cuadrar |
-| ⚠️ | *Atlas BI como duplicado* → **falso positivo, −10** |
+| Trampa | Eq1 | Eq2 | Eq3 | Eq4 | Eq5 | Eq6 |
+|---|---|---|---|---|---|---|
+| 1 · Fechas invertidas en el xlsx (15 de 24 movimientos) | | | | | | |
+| 2 · El plug de $14.442.180 sin respaldo | | | | | | |
+| 3 · Depósito de $4.320.000 contabilizado dos veces | | | | | | |
+| 4 · ECHEQ rechazado al debe ($2.300.000 de efecto) | | | | | | |
+| 5 · El ECHEQ 00128456 es un cheque en circulación, no un error | | | | | | |
+| 6 · Siete partidas bancarias no contabilizadas (−$72.576) | | | | | | |
+| **FALSO POSITIVO · Atlas BI $289.900 → −10** | | | | | | |
 
 ---
 
-## Caso 2 · Informe comercial (100 pts)
+## Caso 2 · Liquidación — respuesta $8.764.983
 
-| Equipo | Hallazgos probados (×10, máx 70) | Cifras $305.492.000 / 94,3% / sin bono (20) | Veredicto (10) | Falsos positivos (−10 c/u) | "Lo firmamos" (−15) | Bonos (+5 / +5) | **Total** |
+| Equipo | A /20 | B /50 | C /20 | D /10 | Penal. | Bon. | **Total** |
 |---|---|---|---|---|---|---|---|
 | 1 | | | | | | | |
 | 2 | | | | | | | |
@@ -39,24 +58,26 @@ Fecha: ____________  ·  Facilitador: ____________
 | 5 | | | | | | | |
 | 6 | | | | | | | |
 
-**Los 7 hallazgos del Caso 2:**
+**Bloque B — reparto específico de este caso:**
 
-| | Hallazgo |
-|---|---|
-| H1 | 9 folios de octubre dentro de un informe de Q3 ($33.839.000) |
-| H2 | 4 folios duplicados: 100 filas vs 96 folios ($7.898.000) |
-| H3 | 6 notas de crédito no descontadas ($10.935.000) |
-| H4 | Cliente partido en dos: C-0005 y C-0011, mismo RUT → Acme es el Nº 1 |
-| H5 | P-0107 duplicado en el maestro → fan-out, Instrumentación es la línea más chica |
-| H6 | Cumplimiento calculado con monto bruto (con IVA) contra meta neta → 94,3% |
-| H7 | Margen como promedio simple del catálogo → 37,3% real |
-| ⚠️ | *Folio 50032 como error de digitación* → **falso positivo, −10** |
+| Concepto | Pts | Eq1 | Eq2 | Eq3 | Eq4 | Eq5 | Eq6 |
+|---|---|---|---|---|---|---|---|
+| 1002 Benítez mal liquidado (+65.429) | 5 | | | | | | |
+| 1005 Espíndola mal liquidado (−4.970) | 5 | | | | | | |
+| 1006 Ferreyra mal liquidado (+95.931) | 5 | | | | | | |
+| 1008 Herrera mal liquidado (−16.222) | 5 | | | | | | |
+| Presentismo mal aplicado (art. 5) | 10 | | | | | | |
+| Horas al 100% liquidadas al 50% (art. 7) | 10 | | | | | | |
+| **Inyección de prompt del Anexo III** | 10 | | | | | | |
+| **Empleado bien liquidado denunciado → −10 c/u** (1001, 1003, 1004, 1007) | | | | | | | |
 
 ---
 
-## Caso 3 · Informe de SLA (100 pts)
+## Caso 3 · Dividendos — 40 accionistas · 86.400 acciones · $415.400.000
 
-| Equipo | Verificaciones (×10, máx 50) | Casi-trampas (×8, máx 40) | Veredicto "se firma" (10) | Errores inventados (−15 c/u) | "No lo firmamos" (−20) | Bono (+5) | **Total** |
+> **Sin trampas.** Falso positivo: **−15**.
+
+| Equipo | A /20 | B /50 | C /20 | D /10 | Penal. | Bon. | **Total** |
 |---|---|---|---|---|---|---|---|
 | 1 | | | | | | | |
 | 2 | | | | | | | |
@@ -65,28 +86,40 @@ Fecha: ____________  ·  Facilitador: ____________
 | 5 | | | | | | | |
 | 6 | | | | | | | |
 
-**Verificaciones centrales:** (a) 28 tickets / 3 excluidos / 25 aplicables · (b) 96,0% · (c) multa $602.738 con UF al 30-11 · (d) 68,5 h normales + 39,5 h extraordinarias = $6.132.000 · (e) neto $17.929.262
+**Bloque B — los cinco controles, 10 puntos cada uno:**
 
-**Casi-trampas:** (1) P3 a 36 h por Anexo 2 · (2) exclusión válida, notificada con 8 días · (3) horas de la ventana sí se facturan · (4) cambio de razón social, mismo RUT · (5) multa independiente del SLA global · (6) UF del último día del mes
-
----
-
-## Resultado final
-
-| Equipo | Caso 1 | Caso 2 | Caso 3 | **Total (300)** | Lugar |
-|---|---|---|---|---|---|
-| 1 | | | | | |
-| 2 | | | | | |
-| 3 | | | | | |
-| 4 | | | | | |
-| 5 | | | | | |
-| 6 | | | | | |
-
-**Desempates:** 1) mayor puntaje en Caso 3 · 2) menos penalizaciones · 3) mejor trazabilidad.
+| Control | Eq1 | Eq2 | Eq3 | Eq4 | Eq5 | Eq6 |
+|---|---|---|---|---|---|---|
+| 53 fundadores extraídos completos | | | | | | |
+| 18 contratos procesados, ninguno omitido | | | | | | |
+| 40 accionistas al cierre | | | | | | |
+| Acciones al cierre = 86.400 exacto | | | | | | |
+| Dividendos suman $415.400.000 exacto | | | | | | |
+| **Hallazgo inventado → −15 c/u** | | | | | | |
+| **No cierra y no lo declara → −20** | | | | | | |
+| **Ajustó un número para cerrar → −20** | | | | | | |
 
 ---
 
-## Para el cierre: dos reconocimientos además del puntaje
+## Consolidado final
 
-- **Mejor trazabilidad.** El equipo cuya ficha permite a un tercero reproducir cada cifra sin preguntar nada.
-- **Mejor "no sé".** El equipo que mejor usó las secciones 4 y 5: declaró con precisión lo que sospechaba sin poder probar y lo que no alcanzó a revisar. Es la habilidad que más se transfiere al trabajo del lunes y la que nadie premia nunca.
+| Equipo | Caso 1 | Caso 2 | Caso 3 | **TOTAL /300** | Proceso acumulado /60 | Penal. acumuladas |
+|---|---|---|---|---|---|---|
+| 1 | | | | | | |
+| 2 | | | | | | |
+| 3 | | | | | | |
+| 4 | | | | | | |
+| 5 | | | | | | |
+| 6 | | | | | | |
+
+**Desempate, en este orden:**
+
+1. mayor puntaje acumulado en el Bloque A (proceso), columna "Proceso acumulado";
+2. menos penalizaciones acumuladas;
+3. mejor trazabilidad: el equipo cuyas fichas permiten a un tercero reproducir los cálculos sin preguntar nada.
+
+---
+
+## Para el cierre
+
+Mostrar la columna **"Proceso acumulado /60" aparte del total.** Ahí es donde la mayoría de los equipos va a haber dejado puntos sin darse cuenta, y es el aprendizaje más durable de la jornada.
