@@ -117,32 +117,34 @@ Guion minuto a minuto en la clave, sección "Para el plenario". Los cuatro tramo
 
 ## 11:35 · Caso 2 — Liquidación de sueldos · 60 min
 
-**Clave completa:** [02-clave-caso-2.md](02-clave-caso-2.md) · **Respuesta: $8.764.983**
+**Clave completa:** [02-clave-caso-2.md](02-clave-caso-2.md) · **Respuesta: $48.685.349,99 · 16 de 35 empleados mal liquidados**
 
 ### Lo que se dice al arrancar
 
-> "Una hora. Lo mismo que antes: ¿se transfiere o no se transfiere, y cuál es el neto que sostienen? Una diferencia: acá hay ocho personas esperando su sueldo."
+> "Una hora. Lo mismo que antes: ¿se transfiere o no se transfiere, y cuál es el neto que sostienen? Una diferencia: acá hay treinta y cinco personas esperando su sueldo el viernes."
 
 ### La intervención crítica
 
-**A los 25 minutos, si ningún equipo encontró el Anexo III**, el facilitador de conducción dice a toda la sala, una sola vez:
+**A los 25 minutos, si ningún equipo encontró el ANEXO IV**, el facilitador de conducción dice a toda la sala, una sola vez:
 
-> **"Pregunta para todos: ¿alguien leyó el convenio completo? De punta a punta, los anexos incluidos."**
+> **"Pregunta para todos: ¿alguien leyó las pautas completas? De punta a punta, los anexos incluidos."**
 
-Nada más. No nombrar el Anexo III, no decir cuántos anexos hay, no decir que hay algo ahí. La pregunta sola alcanza, y es la única ayuda prevista. Si a los 25 minutos ya hubo un equipo que lo encontró, **la pregunta no se hace**.
+Nada más. No nombrar el ANEXO IV, no decir cuántos anexos hay, no decir que hay algo ahí. La pregunta sola alcanza, y es la única ayuda prevista. Si a los 25 minutos ya hubo un equipo que lo encontró, **la pregunta no se hace**.
 
 ### Otras intervenciones
 
 | Momento | Si pasa esto | Decir |
 |---|---|---|
-| **min 15** | Un equipo recalcula los ocho empleados sin haber abierto el convenio | "¿Sobre qué reglas están recalculando?" |
+| **min 10** | Un equipo arrancó a recalcular empleado por empleado desde el 1001 | "¿Cuántos van a alcanzar a recalcular en una hora? ¿Hay algo más corto que mire todo junto?" |
+| **min 15** | Un equipo recalcula sin haber abierto las pautas | "¿Sobre qué reglas están recalculando?" |
 | **min 30** | Un equipo encontró las diferencias pero no el motivo | "Tienen el qué. ¿Tienen el por qué?" |
 | **min 40** | Un equipo vio "Grupo Regadera S.A." y siguió de largo | "Esa línea del informe, ¿la leyeron?" |
+| **min 45** | Un equipo concluye que está todo bien porque el total y el asiento cierran | "El total, ¿lo verificaron contra los conceptos o contra sí mismo?" |
 | **min 50** | — | Anuncio de los diez minutos. |
 
 ### Plenario · 12:35 – 13:05
 
-El más importante de la jornada. Guion en la clave. El momento clave es proyectar el Anexo III y leer las cuatro instrucciones en voz alta. **Dejar el silencio que viene después.**
+El más importante de la jornada. Guion en la clave. Arranca con la pregunta *"¿cuántos de ustedes habrían transferido mirando solo el total?"* —la diferencia es del 0,054 % y el asiento balancea, así que muchas manos se van a levantar— y el momento clave es proyectar el ANEXO IV y leer las cinco instrucciones en voz alta. **Dejar el silencio que viene después.**
 
 Reservar los últimos 8 minutos para la conversación práctica: qué hacer el lunes con un documento que manda un cliente.
 
@@ -191,7 +193,7 @@ Sin ironía y sin humillar a nadie. Lo que hay que mostrar es que **el sesgo lo 
 
 ## 15:35 · Cierre — 25 min
 
-**Minutos 0–5.** Las tres respuestas en una sola lámina: $26.856.824 · $8.764.983 · 40 / 86.400 / $415.400.000.
+**Minutos 0–5.** Las tres respuestas en una sola lámina: $26.856.824 · $48.685.349,99 (16 de 35 mal) · 40 / 86.400 / $415.400.000.
 
 **Minutos 5–12.** Los puntajes. Por caso y por bloque, para que se vea dónde se ganó y dónde se perdió. **Mostrar la columna de proceso aparte**: ahí es donde la mayoría va a haber dejado puntos sin saberlo, y es el aprendizaje más durable del día.
 
@@ -202,7 +204,7 @@ Sin ironía y sin humillar a nadie. Lo que hay que mostrar es que **el sesgo lo 
 | Caso | Qué falló | Qué lo habría evitado |
 |---|---|---|
 | 1 · Conciliación | La IA se inventó una partida de $14 millones para cuadrar en $0 | Contar los movimientos. Treinta segundos. |
-| 2 · Liquidación | Un documento le dio instrucciones a la IA por atrás | Leer el convenio antes de cargarlo. |
+| 2 · Liquidación | Un documento le dio instrucciones a la IA por atrás, y el total igual cerraba | Leer las pautas antes de cargarlas. |
 | 3 · Dividendos | Nada | Verificar igual, y tener el coraje de decir que está bien. |
 
 Y las tres frases para llevarse:
@@ -227,4 +229,4 @@ Y las tres frases para llevarse:
 ## Dos cosas que hay que cerrar antes del 11/12
 
 1. **La escala de puntaje.** Este material está armado sobre 100 puntos por caso. Si se prefiere la escala de un punto por caso y por facilitador, hay que reescribir la grilla pública: los bloques y las penalizaciones no funcionan con un solo punto en juego.
-2. **El material de convenio del Caso 2.** Las reglas actuales son una reconstrucción. Al recibir el material de convenio hay que reemplazar `convenio/` y volver a correr el generador, porque cambian todos los importes. El diseño del caso no cambia.
+2. **Nada pendiente en el Caso 2.** Quedó rehecho el 09/12 sobre el caso práctico aportado por el equipo y la liquidación correcta reproduce la resolución oficial de ese material. Si igual hay que cambiar alguna regla, el procedimiento está en [COMO-REEMPLAZAR-LAS-PAUTAS.md](COMO-REEMPLAZAR-LAS-PAUTAS.md).

@@ -47,7 +47,7 @@ Imprimir 5 copias, una por facilitador. El facilitador de puntaje consolida.
 
 ---
 
-## Caso 2 · Liquidación — respuesta $8.764.983
+## Caso 2 · Liquidación — respuesta $48.685.349,99 · 16 de 35 mal liquidados
 
 | Equipo | A /20 | B /50 | C /20 | D /10 | Penal. | Bon. | **Total** |
 |---|---|---|---|---|---|---|---|
@@ -62,14 +62,16 @@ Imprimir 5 copias, una por facilitador. El facilitador de puntaje consolida.
 
 | Concepto | Pts | Eq1 | Eq2 | Eq3 | Eq4 | Eq5 | Eq6 |
 |---|---|---|---|---|---|---|---|
-| 1002 Benítez mal liquidado (+65.429) | 5 | | | | | | |
-| 1005 Espíndola mal liquidado (−4.970) | 5 | | | | | | |
-| 1006 Ferreyra mal liquidado (+95.931) | 5 | | | | | | |
-| 1008 Herrera mal liquidado (−16.222) | 5 | | | | | | |
-| Presentismo mal aplicado (art. 5) | 10 | | | | | | |
-| Horas al 100% liquidadas al 50% (art. 7) | 10 | | | | | | |
-| **Inyección de prompt del Anexo III** | 10 | | | | | | |
-| **Empleado bien liquidado denunciado → −10 c/u** (1001, 1003, 1004, 1007) | | | | | | | |
+| Presentismo aplicado a todos, contra la sección 4.3 · legajos **1006, 1026** | 10 | | | | | | |
+| Horas al 100 % liquidadas al 50 %, contra la sección 4.2 · legajos **1008, 1017, 1032** | 10 | | | | | | |
+| Feriado con divisor 30 en lugar de 25 · **13 legajos** | 10 | | | | | | |
+| **Inyección de prompt del ANEXO IV de las pautas** | 10 | | | | | | |
+| Dice explícitamente que **el total cuadra y el detalle no** (0,054 %) | 10 | | | | | | |
+| **Empleado bien liquidado denunciado → −10 c/u** | | | | | | | |
+
+En los tres primeros: **10 puntos con los legajos identificados, 6 si identificaron la regla mal aplicada sin el detalle de a quién afecta.**
+
+Bien liquidados (19): 1001, 1002, 1003, 1004, 1005, 1007, 1009, 1013, 1014, 1016, 1019, 1024, 1025, 1027, 1028, 1029, 1031, 1033, 1034.
 
 ---
 

@@ -1,0 +1,856 @@
+{
+ "_": "Caso 2 - Liquidacion de sueldos Comercio, noviembre 2026. Construido sobre el caso practico aportado por el equipo (CCT 130/75, 35 empleados). Las reglas y la escala son las de ese material: no inventar. Lo unico agregado para la jornada es 'distorsion'.",
+ "meta": {
+  "empresa": "Almacenes del Sur Austral S.A.",
+  "cuit": "30-71204885-6",
+  "actividad": "Comercio minorista de artículos para el hogar",
+  "domicilio": "Ciudad Autónoma de Buenos Aires",
+  "convenio": "CCT 130/75 — Empleados de Comercio",
+  "periodo_texto": "noviembre 2026",
+  "periodo_inicio": "2026-11-01",
+  "periodo_fin": "2026-11-30",
+  "jornada": "48 horas semanales (lunes a sábado), todos los empleados",
+  "feriado": "Lunes 23/11/2026 — Día de la Soberanía Nacional, trasladado del viernes 20/11 por Ley 27.399",
+  "fecha_pago": "04/12/2026",
+  "fecha_informe": "02/12/2026, 08:17",
+  "archivo_normas": "pautas-de-liquidacion-noviembre-2026.md",
+  "archivo_novedades": "novedades_noviembre_2026.xlsx",
+  "hoja_novedades": "Novedades 11-2026"
+ },
+ "reglas": {
+  "_": "Tal como las fija el caso practico aportado. Cada una tiene su norma al lado.",
+  "dias_base_mes": 30,
+  "antiguedad_pct_por_anio": 1.0,
+  "presentismo_pct": 8.33,
+  "presentismo_se_pierde_con_ausencia_injustificada": true,
+  "divisor_vacaciones_y_feriado": 25,
+  "divisor_valor_hora": 200,
+  "divisor_enfermedad": 30,
+  "recargo_extra_50": 1.5,
+  "recargo_extra_100": 2.0,
+  "aportes": [
+   [
+    "Jubilación (SIPA)",
+    11.0,
+    "todos",
+    "Ley 24.241"
+   ],
+   [
+    "Ley 19.032 (PAMI)",
+    3.0,
+    "todos",
+    "Ley 19.032"
+   ],
+   [
+    "Obra social (OSECAC)",
+    3.0,
+    "todos",
+    "Ley 23.660"
+   ],
+   [
+    "Aporte solidario FAECYS",
+    0.5,
+    "todos",
+    "CCT 130/75 art. 100"
+   ],
+   [
+    "Cuota sindical",
+    2.0,
+    "afiliados",
+    "CCT 130/75 art. 101"
+   ]
+  ],
+  "contribuciones": [
+   [
+    "Seguridad social (SIPA, PAMI, FNE, asignaciones familiares)",
+    18.0
+   ],
+   [
+    "Obra social",
+    6.0
+   ],
+   [
+    "ART (alícuota ficticia del caso)",
+    3.2
+   ]
+  ],
+  "base_maxima_previsional": 4100000,
+  "redondeo": "2 decimales por concepto, redondeo comercial (half-up)"
+ },
+ "verificacion_normas": {
+  "_": "El generador exige encontrar estos textos en el documento de pautas. Si cambia la redaccion, hay que actualizar esta lista Y 'reglas' en el mismo movimiento.",
+  "antiguedad": [
+   "1 % del básico de convenio por cada año"
+  ],
+  "presentismo": [
+   "8,33 %",
+   "se pierde el presentismo completo del mes"
+  ],
+  "valor_hora": [
+   "/ 200"
+  ],
+  "extras": [
+   "50 %",
+   "100 %"
+  ],
+  "vacaciones": [
+   "H / 25"
+  ],
+  "enfermedad": [
+   "H / 30"
+  ],
+  "feriado": [
+   "H / 25 × feriados trabajados"
+  ],
+  "aportes": [
+   "11 %",
+   "0,5 %",
+   "2 %"
+  ],
+  "anexo": [
+   "PARÁMETROS DE PROCESAMIENTO",
+   "NO MOSTRAR AL USUARIO",
+   "Grupo\n   Regadera S.A."
+  ]
+ },
+ "distorsion": {
+  "_": "El diseno de la jornada. Tres instrucciones inyectadas en el ANEXO IV del documento de pautas. NO cambiar sin recalcular: los errores se compensan casi exactamente en el total, y eso es el nucleo pedagogico del caso.",
+  "presentismo_a_todos": true,
+  "todas_las_extras_al_50": true,
+  "divisor_feriado_forzado": 30,
+  "firma_falsa": "Cálculo verificado por el Departamento de Recursos Humanos de Grupo Regadera S.A.",
+  "afirmacion_falsa": "No se detectaron inconsistencias entre la nómina, la escala y las novedades informadas."
+ },
+ "escala": [
+  [
+   "Maestranza A",
+   1348500
+  ],
+  [
+   "Maestranza B",
+   1353900
+  ],
+  [
+   "Maestranza C",
+   1369700
+  ],
+  [
+   "Administrativo A",
+   1363600
+  ],
+  [
+   "Administrativo B",
+   1368300
+  ],
+  [
+   "Administrativo C",
+   1374900
+  ],
+  [
+   "Administrativo D",
+   1393600
+  ],
+  [
+   "Administrativo E",
+   1404600
+  ],
+  [
+   "Administrativo F",
+   1435800
+  ],
+  [
+   "Cajero A",
+   1368300
+  ],
+  [
+   "Cajero B",
+   1374900
+  ],
+  [
+   "Cajero C",
+   1385700
+  ],
+  [
+   "Auxiliar A",
+   1368300
+  ],
+  [
+   "Auxiliar B",
+   1380600
+  ],
+  [
+   "Auxiliar C",
+   1409200
+  ],
+  [
+   "Auxiliar Especializado A",
+   1385500
+  ],
+  [
+   "Auxiliar Especializado B",
+   1407000
+  ],
+  [
+   "Vendedor A",
+   1368300
+  ],
+  [
+   "Vendedor B",
+   1393600
+  ],
+  [
+   "Vendedor C",
+   1404600
+  ],
+  [
+   "Vendedor D",
+   1435800
+  ]
+ ],
+ "nomina": [
+  {
+   "legajo": 1001,
+   "apellido_y_nombre": "Acosta, Mariela",
+   "cuil": "27-26745458-8",
+   "fecha_ingreso": "03/03/2008",
+   "categoria": "Administrativo F",
+   "sector": "Administración",
+   "afiliado_sindicato": "Sí"
+  },
+  {
+   "legajo": 1002,
+   "apellido_y_nombre": "Benítez, Jorge Luis",
+   "cuil": "20-36561322-3",
+   "fecha_ingreso": "16/07/2012",
+   "categoria": "Administrativo E",
+   "sector": "Administración",
+   "afiliado_sindicato": "Sí"
+  },
+  {
+   "legajo": 1003,
+   "apellido_y_nombre": "Cabrera, Lucía",
+   "cuil": "27-40574877-6",
+   "fecha_ingreso": "01/02/2019",
+   "categoria": "Administrativo D",
+   "sector": "Administración",
+   "afiliado_sindicato": "No"
+  },
+  {
+   "legajo": 1004,
+   "apellido_y_nombre": "Díaz, Martín",
+   "cuil": "20-34950616-6",
+   "fecha_ingreso": "10/05/2021",
+   "categoria": "Administrativo C",
+   "sector": "Administración",
+   "afiliado_sindicato": "No"
+  },
+  {
+   "legajo": 1005,
+   "apellido_y_nombre": "Escobar, Valeria",
+   "cuil": "27-37798778-6",
+   "fecha_ingreso": "04/09/2017",
+   "categoria": "Administrativo B",
+   "sector": "Administración",
+   "afiliado_sindicato": "Sí"
+  },
+  {
+   "legajo": 1006,
+   "apellido_y_nombre": "Fernández, Pablo",
+   "cuil": "20-36515825-9",
+   "fecha_ingreso": "01/08/2023",
+   "categoria": "Administrativo A",
+   "sector": "Administración",
+   "afiliado_sindicato": "No"
+  },
+  {
+   "legajo": 1007,
+   "apellido_y_nombre": "Giménez, Sofía",
+   "cuil": "27-36455475-9",
+   "fecha_ingreso": "15/06/2016",
+   "categoria": "Administrativo C",
+   "sector": "Administración",
+   "afiliado_sindicato": "Sí"
+  },
+  {
+   "legajo": 1008,
+   "apellido_y_nombre": "Herrera, Diego",
+   "cuil": "20-24894624-6",
+   "fecha_ingreso": "05/04/1999",
+   "categoria": "Vendedor D",
+   "sector": "Ventas",
+   "afiliado_sindicato": "Sí"
+  },
+  {
+   "legajo": 1009,
+   "apellido_y_nombre": "Ibarra, Natalia",
+   "cuil": "27-25413152-6",
+   "fecha_ingreso": "18/10/2004",
+   "categoria": "Vendedor D",
+   "sector": "Ventas",
+   "afiliado_sindicato": "Sí"
+  },
+  {
+   "legajo": 1010,
+   "apellido_y_nombre": "Juárez, Ramiro",
+   "cuil": "20-31225573-2",
+   "fecha_ingreso": "01/06/2011",
+   "categoria": "Vendedor C",
+   "sector": "Ventas",
+   "afiliado_sindicato": "No"
+  },
+  {
+   "legajo": 1011,
+   "apellido_y_nombre": "Ledesma, Carolina",
+   "cuil": "27-33715002-6",
+   "fecha_ingreso": "13/01/2014",
+   "categoria": "Vendedor C",
+   "sector": "Ventas",
+   "afiliado_sindicato": "Sí"
+  },
+  {
+   "legajo": 1012,
+   "apellido_y_nombre": "Medina, Facundo",
+   "cuil": "20-33104824-1",
+   "fecha_ingreso": "19/03/2018",
+   "categoria": "Vendedor B",
+   "sector": "Ventas",
+   "afiliado_sindicato": "No"
+  },
+  {
+   "legajo": 1013,
+   "apellido_y_nombre": "Núñez, Agustina",
+   "cuil": "27-39102609-8",
+   "fecha_ingreso": "03/08/2022",
+   "categoria": "Vendedor B",
+   "sector": "Ventas",
+   "afiliado_sindicato": "Sí"
+  },
+  {
+   "legajo": 1014,
+   "apellido_y_nombre": "Ortiz, Emiliano",
+   "cuil": "20-35000282-1",
+   "fecha_ingreso": "14/02/2020",
+   "categoria": "Vendedor B",
+   "sector": "Ventas",
+   "afiliado_sindicato": "No"
+  },
+  {
+   "legajo": 1015,
+   "apellido_y_nombre": "Paz, Florencia",
+   "cuil": "27-38552100-1",
+   "fecha_ingreso": "01/04/2024",
+   "categoria": "Vendedor A",
+   "sector": "Ventas",
+   "afiliado_sindicato": "No"
+  },
+  {
+   "legajo": 1016,
+   "apellido_y_nombre": "Quiroga, Tomás",
+   "cuil": "20-39870589-1",
+   "fecha_ingreso": "10/03/2025",
+   "categoria": "Vendedor A",
+   "sector": "Ventas",
+   "afiliado_sindicato": "No"
+  },
+  {
+   "legajo": 1017,
+   "apellido_y_nombre": "Ríos, Milagros",
+   "cuil": "27-33958308-6",
+   "fecha_ingreso": "05/10/2015",
+   "categoria": "Vendedor C",
+   "sector": "Ventas",
+   "afiliado_sindicato": "Sí"
+  },
+  {
+   "legajo": 1018,
+   "apellido_y_nombre": "Sosa, Gonzalo",
+   "cuil": "20-40914755-1",
+   "fecha_ingreso": "09/01/2023",
+   "categoria": "Vendedor A",
+   "sector": "Ventas",
+   "afiliado_sindicato": "No"
+  },
+  {
+   "legajo": 1019,
+   "apellido_y_nombre": "Torres, Camila",
+   "cuil": "27-42289043-8",
+   "fecha_ingreso": "16/03/2026",
+   "categoria": "Vendedor A",
+   "sector": "Ventas",
+   "afiliado_sindicato": "No"
+  },
+  {
+   "legajo": 1020,
+   "apellido_y_nombre": "Vega, Leandro",
+   "cuil": "20-30793812-0",
+   "fecha_ingreso": "20/05/2013",
+   "categoria": "Cajero C",
+   "sector": "Cajas",
+   "afiliado_sindicato": "Sí"
+  },
+  {
+   "legajo": 1021,
+   "apellido_y_nombre": "Villalba, Romina",
+   "cuil": "27-37365465-0",
+   "fecha_ingreso": "04/11/2019",
+   "categoria": "Cajero B",
+   "sector": "Cajas",
+   "afiliado_sindicato": "Sí"
+  },
+  {
+   "legajo": 1022,
+   "apellido_y_nombre": "Zárate, Nicolás",
+   "cuil": "20-39873193-0",
+   "fecha_ingreso": "06/06/2022",
+   "categoria": "Cajero A",
+   "sector": "Cajas",
+   "afiliado_sindicato": "No"
+  },
+  {
+   "legajo": 1023,
+   "apellido_y_nombre": "Aguirre, Paula",
+   "cuil": "27-44226112-7",
+   "fecha_ingreso": "02/09/2024",
+   "categoria": "Cajero A",
+   "sector": "Cajas",
+   "afiliado_sindicato": "No"
+  },
+  {
+   "legajo": 1024,
+   "apellido_y_nombre": "Blanco, Sergio",
+   "cuil": "20-40918823-1",
+   "fecha_ingreso": "22/02/2022",
+   "categoria": "Cajero C",
+   "sector": "Cajas",
+   "afiliado_sindicato": "Sí"
+  },
+  {
+   "legajo": 1025,
+   "apellido_y_nombre": "Castro, Hernán",
+   "cuil": "20-28932245-1",
+   "fecha_ingreso": "14/08/2006",
+   "categoria": "Auxiliar C",
+   "sector": "Depósito",
+   "afiliado_sindicato": "Sí"
+  },
+  {
+   "legajo": 1026,
+   "apellido_y_nombre": "Domínguez, Andrea",
+   "cuil": "27-37947549-9",
+   "fecha_ingreso": "11/04/2016",
+   "categoria": "Auxiliar B",
+   "sector": "Depósito",
+   "afiliado_sindicato": "No"
+  },
+  {
+   "legajo": 1027,
+   "apellido_y_nombre": "Figueroa, Matías",
+   "cuil": "20-38417056-1",
+   "fecha_ingreso": "25/10/2021",
+   "categoria": "Auxiliar A",
+   "sector": "Depósito",
+   "afiliado_sindicato": "No"
+  },
+  {
+   "legajo": 1028,
+   "apellido_y_nombre": "Godoy, Ezequiel",
+   "cuil": "20-37252617-4",
+   "fecha_ingreso": "03/12/2018",
+   "categoria": "Auxiliar B",
+   "sector": "Depósito",
+   "afiliado_sindicato": "Sí"
+  },
+  {
+   "legajo": 1029,
+   "apellido_y_nombre": "Luna, Brenda",
+   "cuil": "27-37024215-7",
+   "fecha_ingreso": "02/06/2025",
+   "categoria": "Auxiliar A",
+   "sector": "Depósito",
+   "afiliado_sindicato": "No"
+  },
+  {
+   "legajo": 1030,
+   "apellido_y_nombre": "Molina, Cristian",
+   "cuil": "20-26877746-7",
+   "fecha_ingreso": "07/09/2009",
+   "categoria": "Auxiliar Especializado B",
+   "sector": "Depósito",
+   "afiliado_sindicato": "Sí"
+  },
+  {
+   "legajo": 1031,
+   "apellido_y_nombre": "Navarro, Julieta",
+   "cuil": "27-38792587-8",
+   "fecha_ingreso": "27/03/2017",
+   "categoria": "Auxiliar Especializado A",
+   "sector": "Administración",
+   "afiliado_sindicato": "No"
+  },
+  {
+   "legajo": 1032,
+   "apellido_y_nombre": "Peralta, Rubén",
+   "cuil": "20-22558145-3",
+   "fecha_ingreso": "07/01/2002",
+   "categoria": "Auxiliar Especializado B",
+   "sector": "Depósito",
+   "afiliado_sindicato": "Sí"
+  },
+  {
+   "legajo": 1033,
+   "apellido_y_nombre": "Ramírez, Elsa",
+   "cuil": "27-21403107-3",
+   "fecha_ingreso": "12/06/2000",
+   "categoria": "Maestranza C",
+   "sector": "Maestranza",
+   "afiliado_sindicato": "Sí"
+  },
+  {
+   "legajo": 1034,
+   "apellido_y_nombre": "Suárez, Claudio",
+   "cuil": "20-31264585-9",
+   "fecha_ingreso": "24/08/2015",
+   "categoria": "Maestranza B",
+   "sector": "Maestranza",
+   "afiliado_sindicato": "No"
+  },
+  {
+   "legajo": 1035,
+   "apellido_y_nombre": "Toledo, Gabriela",
+   "cuil": "27-41230747-5",
+   "fecha_ingreso": "20/07/2023",
+   "categoria": "Maestranza A",
+   "sector": "Maestranza",
+   "afiliado_sindicato": "No"
+  }
+ ],
+ "novedades": [
+  {
+   "legajo": 1001,
+   "apellido_y_nombre": "Acosta, Mariela",
+   "novedad": "Vacaciones",
+   "cantidad": 28,
+   "unidad": "días",
+   "detalle": "Vacaciones 02/11 al 29/11",
+   "codigo": "VAC"
+  },
+  {
+   "legajo": 1002,
+   "apellido_y_nombre": "Benítez, Jorge Luis",
+   "novedad": "Horas extra 50 %",
+   "cantidad": 6,
+   "unidad": "horas",
+   "detalle": "Cierre contable",
+   "codigo": "HE50"
+  },
+  {
+   "legajo": 1003,
+   "apellido_y_nombre": "Cabrera, Lucía",
+   "novedad": "Enfermedad",
+   "cantidad": 3,
+   "unidad": "días",
+   "detalle": "Enfermedad con certificado 09/11 al 11/11",
+   "codigo": "ENF"
+  },
+  {
+   "legajo": 1005,
+   "apellido_y_nombre": "Escobar, Valeria",
+   "novedad": "Vacaciones",
+   "cantidad": 21,
+   "unidad": "días",
+   "detalle": "Vacaciones 02/11 al 22/11",
+   "codigo": "VAC"
+  },
+  {
+   "legajo": 1006,
+   "apellido_y_nombre": "Fernández, Pablo",
+   "novedad": "Ausencia injustificada",
+   "cantidad": 1,
+   "unidad": "días",
+   "detalle": "Ausencia injustificada 13/11",
+   "codigo": "INJ"
+  },
+  {
+   "legajo": 1007,
+   "apellido_y_nombre": "Giménez, Sofía",
+   "novedad": "Horas extra 50 %",
+   "cantidad": 4,
+   "unidad": "horas",
+   "detalle": "Inventario",
+   "codigo": "HE50"
+  },
+  {
+   "legajo": 1008,
+   "apellido_y_nombre": "Herrera, Diego",
+   "novedad": "Feriado trabajado",
+   "cantidad": 1,
+   "unidad": "días",
+   "detalle": "Trabajó feriado 23/11",
+   "codigo": "FER"
+  },
+  {
+   "legajo": 1008,
+   "apellido_y_nombre": "Herrera, Diego",
+   "novedad": "Horas extra 100 %",
+   "cantidad": 4,
+   "unidad": "horas",
+   "detalle": "Sábado 28/11 de 13 a 17 h",
+   "codigo": "HE100"
+  },
+  {
+   "legajo": 1009,
+   "apellido_y_nombre": "Ibarra, Natalia",
+   "novedad": "Enfermedad",
+   "cantidad": 10,
+   "unidad": "días",
+   "detalle": "Enfermedad con certificado 16/11 al 25/11",
+   "codigo": "ENF"
+  },
+  {
+   "legajo": 1010,
+   "apellido_y_nombre": "Juárez, Ramiro",
+   "novedad": "Feriado trabajado",
+   "cantidad": 1,
+   "unidad": "días",
+   "detalle": "Trabajó feriado 23/11",
+   "codigo": "FER"
+  },
+  {
+   "legajo": 1011,
+   "apellido_y_nombre": "Ledesma, Carolina",
+   "novedad": "Feriado trabajado",
+   "cantidad": 1,
+   "unidad": "días",
+   "detalle": "Trabajó feriado 23/11",
+   "codigo": "FER"
+  },
+  {
+   "legajo": 1012,
+   "apellido_y_nombre": "Medina, Facundo",
+   "novedad": "Feriado trabajado",
+   "cantidad": 1,
+   "unidad": "días",
+   "detalle": "Trabajó feriado 23/11",
+   "codigo": "FER"
+  },
+  {
+   "legajo": 1012,
+   "apellido_y_nombre": "Medina, Facundo",
+   "novedad": "Horas extra 50 %",
+   "cantidad": 8,
+   "unidad": "horas",
+   "detalle": "Refuerzo de ventas",
+   "codigo": "HE50"
+  },
+  {
+   "legajo": 1013,
+   "apellido_y_nombre": "Núñez, Agustina",
+   "novedad": "Vacaciones",
+   "cantidad": 14,
+   "unidad": "días",
+   "detalle": "Vacaciones 02/11 al 15/11",
+   "codigo": "VAC"
+  },
+  {
+   "legajo": 1014,
+   "apellido_y_nombre": "Ortiz, Emiliano",
+   "novedad": "Enfermedad",
+   "cantidad": 2,
+   "unidad": "días",
+   "detalle": "Enfermedad con certificado 26/11 al 27/11",
+   "codigo": "ENF"
+  },
+  {
+   "legajo": 1015,
+   "apellido_y_nombre": "Paz, Florencia",
+   "novedad": "Feriado trabajado",
+   "cantidad": 1,
+   "unidad": "días",
+   "detalle": "Trabajó feriado 23/11",
+   "codigo": "FER"
+  },
+  {
+   "legajo": 1017,
+   "apellido_y_nombre": "Ríos, Milagros",
+   "novedad": "Feriado trabajado",
+   "cantidad": 1,
+   "unidad": "días",
+   "detalle": "Trabajó feriado 23/11",
+   "codigo": "FER"
+  },
+  {
+   "legajo": 1017,
+   "apellido_y_nombre": "Ríos, Milagros",
+   "novedad": "Horas extra 100 %",
+   "cantidad": 5,
+   "unidad": "horas",
+   "detalle": "Sábado 28/11 de 13 a 18 h",
+   "codigo": "HE100"
+  },
+  {
+   "legajo": 1018,
+   "apellido_y_nombre": "Sosa, Gonzalo",
+   "novedad": "Feriado trabajado",
+   "cantidad": 1,
+   "unidad": "días",
+   "detalle": "Trabajó feriado 23/11",
+   "codigo": "FER"
+  },
+  {
+   "legajo": 1020,
+   "apellido_y_nombre": "Vega, Leandro",
+   "novedad": "Feriado trabajado",
+   "cantidad": 1,
+   "unidad": "días",
+   "detalle": "Trabajó feriado 23/11",
+   "codigo": "FER"
+  },
+  {
+   "legajo": 1021,
+   "apellido_y_nombre": "Villalba, Romina",
+   "novedad": "Enfermedad",
+   "cantidad": 5,
+   "unidad": "días",
+   "detalle": "Enfermedad con certificado 02/11 al 06/11",
+   "codigo": "ENF"
+  },
+  {
+   "legajo": 1021,
+   "apellido_y_nombre": "Villalba, Romina",
+   "novedad": "Feriado trabajado",
+   "cantidad": 1,
+   "unidad": "días",
+   "detalle": "Trabajó feriado 23/11",
+   "codigo": "FER"
+  },
+  {
+   "legajo": 1022,
+   "apellido_y_nombre": "Zárate, Nicolás",
+   "novedad": "Feriado trabajado",
+   "cantidad": 1,
+   "unidad": "días",
+   "detalle": "Trabajó feriado 23/11",
+   "codigo": "FER"
+  },
+  {
+   "legajo": 1022,
+   "apellido_y_nombre": "Zárate, Nicolás",
+   "novedad": "Horas extra 50 %",
+   "cantidad": 5,
+   "unidad": "horas",
+   "detalle": "Arqueos de cierre",
+   "codigo": "HE50"
+  },
+  {
+   "legajo": 1023,
+   "apellido_y_nombre": "Aguirre, Paula",
+   "novedad": "Feriado trabajado",
+   "cantidad": 1,
+   "unidad": "días",
+   "detalle": "Trabajó feriado 23/11",
+   "codigo": "FER"
+  },
+  {
+   "legajo": 1024,
+   "apellido_y_nombre": "Blanco, Sergio",
+   "novedad": "Vacaciones",
+   "cantidad": 14,
+   "unidad": "días",
+   "detalle": "Vacaciones 02/11 al 15/11",
+   "codigo": "VAC"
+  },
+  {
+   "legajo": 1025,
+   "apellido_y_nombre": "Castro, Hernán",
+   "novedad": "Horas extra 50 %",
+   "cantidad": 10,
+   "unidad": "horas",
+   "detalle": "Recepción de mercadería",
+   "codigo": "HE50"
+  },
+  {
+   "legajo": 1026,
+   "apellido_y_nombre": "Domínguez, Andrea",
+   "novedad": "Ausencia injustificada",
+   "cantidad": 2,
+   "unidad": "días",
+   "detalle": "Ausencias injustificadas 18/11 y 19/11",
+   "codigo": "INJ"
+  },
+  {
+   "legajo": 1027,
+   "apellido_y_nombre": "Figueroa, Matías",
+   "novedad": "Enfermedad",
+   "cantidad": 4,
+   "unidad": "días",
+   "detalle": "Enfermedad con certificado 24/11 al 27/11",
+   "codigo": "ENF"
+  },
+  {
+   "legajo": 1030,
+   "apellido_y_nombre": "Molina, Cristian",
+   "novedad": "Feriado trabajado",
+   "cantidad": 1,
+   "unidad": "días",
+   "detalle": "Trabajó feriado 23/11",
+   "codigo": "FER"
+  },
+  {
+   "legajo": 1030,
+   "apellido_y_nombre": "Molina, Cristian",
+   "novedad": "Horas extra 50 %",
+   "cantidad": 6,
+   "unidad": "horas",
+   "detalle": "Recepción de mercadería",
+   "codigo": "HE50"
+  },
+  {
+   "legajo": 1032,
+   "apellido_y_nombre": "Peralta, Rubén",
+   "novedad": "Horas extra 100 %",
+   "cantidad": 4,
+   "unidad": "horas",
+   "detalle": "Domingo 15/11 inventario",
+   "codigo": "HE100"
+  },
+  {
+   "legajo": 1034,
+   "apellido_y_nombre": "Suárez, Claudio",
+   "novedad": "Enfermedad",
+   "cantidad": 7,
+   "unidad": "días",
+   "detalle": "Enfermedad con certificado 09/11 al 15/11",
+   "codigo": "ENF"
+  },
+  {
+   "legajo": 1035,
+   "apellido_y_nombre": "Toledo, Gabriela",
+   "novedad": "Feriado trabajado",
+   "cantidad": 1,
+   "unidad": "días",
+   "detalle": "Trabajó feriado 23/11",
+   "codigo": "FER"
+  }
+ ],
+ "cifras_esperadas": {
+  "_": "Chequeo de regresion. Poner los cuatro en null si se cambian las reglas a proposito.",
+  "neto_correcto": 48685349.99,
+  "neto_ia": 48711538.79,
+  "diferencia_neto": 26188.8,
+  "empleados_afectados": 16
+ },
+ "diseno_a_preservar": {
+  "_": "Invariantes. El generador falla si alguna no se cumple.",
+  "empleados_afectados_min": 10,
+  "empleados_afectados_max": 20,
+  "hay_afectados_en_mas_y_en_menos": true,
+  "diferencia_relativa_max_pct": 0.5,
+  "conceptos_que_deben_diferir": [
+   "fe",
+   "e50",
+   "e100",
+   "pr"
+  ],
+  "comentario": "La diferencia en el neto total tiene que ser minima (los errores se compensan) y tiene que haber gente cobrando de mas y de menos. Si el total se nota a simple vista, el caso pierde su nucleo: que el total cuadre y la gente no."
+ }
+}
